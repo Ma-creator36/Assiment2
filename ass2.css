@@ -1,0 +1,65 @@
+body{
+    border: 12px solid violet;
+     
+}
+
+
+.first{
+    text-align: center;
+}
+.container{
+   display: flex;
+   justify-content: space-around;
+   gap: 20px;
+    background-color: whitesmoke;
+  
+   
+}
+#h4{
+    color: blue;
+}
+.second-section{
+    position: relative;
+    background-color: white;
+    
+    height: 500px;
+    width: 300px;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    
+}
+#h2{
+    text-align: center;
+    color: black;
+}
+.second{
+    background-color: #d3d9ef;
+    border: 2px solid white;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    
+}
+#hi{
+    position: absolute;
+    top: 11px;
+    left: 130px;
+    background-color: gold;
+    border-radius: 15px;
+    padding: 5px 10px;
+
+}
+
+#btn{
+    background-color: blue;
+    color: white;
+  width: 200px;
+  height: 40px;
+  border-radius: 25px;
+    align-items: center;
+    cursor: pointer;
+}
+.projects{
+    background-color: white;
+}
